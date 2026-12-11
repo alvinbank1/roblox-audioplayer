@@ -8,7 +8,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 -- 설정
 -- ==========================================
 
-local SERVER = "http://audioserver.altercar.kro.kr:9999" -- 파이썬 서버 주소
+local SERVER = "" -- 파이썬 서버 주소
 
 local AudioBinary = ReplicatedStorage:WaitForChild("AudioBinary")
 
